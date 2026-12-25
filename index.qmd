@@ -1,5 +1,9 @@
 ---
 title: "BIO145_Student_Repo_Template"
+output:
+    html_document:
+        theme: cerulean
+        highlight: tango
 ---
 
 This is a Quarto website.
